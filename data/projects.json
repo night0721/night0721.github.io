@@ -1,4 +1,14 @@
 [
+	{
+		"name": "zsm",
+		"description": "Zen Secure Messaging, end-to-end encrypted chat protocol and messaging application",
+		"url": "https://github.com/night0721/zsm"
+	},
+    {
+        "name": "ccc",
+        "description": "Fast, small, hackable TUI file manager with no dependency",
+        "url": "https://github.com/night0721/ccc"
+    },
     {
         "name":"NYX",
         "description":"The first CODM statistics, builds and gunsmith bot for Discord users, partnered with YouTubers for accurate data",
@@ -8,11 +18,6 @@
         "name":"Lilase",
         "description":"Minecraft Quality of Life mod for auction sniping and fliping, with more than 2500 downloads",
         "url":"https://github.com/night0721/Lilase"
-    },
-    {
-        "name": "ccc",
-        "description": "Fast, small, hackable TUI file manager with no dependency",
-        "url": "https://github.com/night0721/ccc"
     },
 	{
 		"name": "vip",
@@ -63,11 +68,6 @@
 		"name": "radish",
 		"description": "Radish Programming Language",
 		"url": "https://github.com/night0721/radish"
-	},
-	{
-		"name": "zsm",
-		"description": "Zen Secure Messaging, end-to-end encrypted chat protocol and messaging application",
-		"url": "https://github.com/night0721/zsm"
 	},
     {
         "name":"Auth Bot",
