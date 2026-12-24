@@ -10,16 +10,19 @@
     {{ $description := cond .IsHome .Site.Params.description (.Description | default .Summary | default
     .Site.Params.description) | markdownify | plainify | htmlUnescape }}
     {{ $description = trim (replaceRE `\s+` " " $description) " " | truncate 160 }}
+    {{ $image := absURL "icon.jpg" }}
+    {{ $type := "website" }}
+    {{ if and .IsPage (eq .Section "posts") }}{{ $type = "article" }}{{ end }}
     <meta name="description" content="{{ $description }}" />
     <meta itemProp="name" content="{{ $title }}" />
     <meta itemProp="description" content="{{ $description }}" />
-    <meta itemProp="image" content="{{ " icon.jpg" | absURL }}" />
+    <meta itemProp="image" content="{{ $image }}" />
     <meta property="og:url" content="{{ .Permalink }}" />
-    <meta property="og:type" content="{{ if and .IsPage (eq .Section " posts") }}article{{ else }}website{{ end }}" />
+    <meta property="og:type" content="{{ $type }}" />
     <meta property="og:title" content="{{ $title }}" />
     <meta property="og:site_name" content="Night" />
     <meta property="og:description" content="{{ $description }}" />
-    <meta property="og:image" content="{{ " icon.jpg" | absURL }}" />
+    <meta property="og:image" content="{{ $image }}" />
     <meta name="twitter:card" content="summary" />
     <link type="application/json+oembed" href="https://night0721.xyz/oembed.json" />
     <script src="/script.js" defer></script>
