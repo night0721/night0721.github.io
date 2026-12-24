@@ -5,18 +5,20 @@
     <link rel="icon" href="/icon.jpg" />
     <meta name="viewport" content="width=device-width, initial-scale=0.9" />
     <meta name="theme-color" content="#deb4d1" data-react-helmet="true" />
-    <meta name="description" content="Backend Developer from Hong Kong" />
-    <meta itemProp="name" content="night0721" />
-    <meta itemProp="description" content="Backend Developer from Hong Kong" />
-    <meta itemProp="image" content="https://night0721.xyz/icon.jpg" />
-    <meta property="og:url" content="https://night0721.xyz/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="night0721" />
+    {{ $title := cond .IsHome .Site.Title .Title }}
+    {{ $description := .Description | default .Summary | default "Backend Developer from Hong Kong" | markdownify | plainify | htmlUnescape }}
+    {{ $description = trim (replaceRE `\s+` " " $description) " " | truncate 160 }}
+    <meta name="description" content="{{ $description }}" />
+    <meta itemProp="name" content="{{ $title }}" />
+    <meta itemProp="description" content="{{ $description }}" />
+    <meta itemProp="image" content="{{ "icon.jpg" | absURL }}" />
+    <meta property="og:url" content="{{ .Permalink }}" />
+    <meta property="og:type" content="{{ if and .IsPage (eq .Section "posts") }}article{{ else }}website{{ end }}" />
+    <meta property="og:title" content="{{ $title }}" />
     <meta property="og:site_name" content="Night" />
-    <meta property="og:description" content="Backend Developer from Hong Kong" />
-    <meta property="og:image" content="https://night0721.xyz/icon.jpg" />
-    <meta content="video.other" property="og:type" />
-    <meta content="image/gif" property="og:image:type" />
+    <meta property="og:description" content="{{ $description }}" />
+    <meta property="og:image" content="{{ "icon.jpg" | absURL }}" />
+    <meta name="twitter:card" content="summary" />
     <link type="application/json+oembed" href="https://night0721.xyz/oembed.json" />
     <script src="/script.js" defer></script>
 	<title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
