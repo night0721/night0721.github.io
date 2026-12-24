@@ -17,7 +17,7 @@
 	{
 		"name": "vip",
 		"description": "Small, fast and featureful vim-insipired text editor with strictly no dependency",
-        "url": "https://github.com/night0721/vuo"
+        "url": "https://github.com/night0721/vip"
 	},
 	{
         "name": "90s",
@@ -65,9 +65,9 @@
 		"url": "https://github.com/night0721/radish"
 	},
 	{
-		"name": "sfb",
-		"description": "Suckless File Bin",
-		"url": "https://github.com/night0721/sfb"
+		"name": "zsm",
+		"description": "Zen Secure Messaging, end-to-end encrypted chat protocol and messaging application",
+		"url": "https://github.com/night0721/zsm"
 	},
     {
         "name":"Auth Bot",
@@ -77,12 +77,12 @@
     {
         "name":"NXC File Host",
         "description":"ShareX server using Next.js API, to shorten URLs, upload image, paste codes, with a simple and easy to use UI",
-        "url":"https://github.com/night0721/nxc-host"
+        "url":"https://github.com/night0721/nxc"
     },
     {
         "name":"NYX API",
         "description":"API using Next.js API Routes to serve purposes of NYX, cath npm package and discord rich presence data",
-        "url":"https://api.night0721.me"
+        "url":"https://github.com/night0721/nyx-api"
     },
     {
         "name":"cath",
