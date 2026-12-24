@@ -13,9 +13,10 @@
     <div class="prompts">
         <label class="hostname" for="prompt">[ ng@2d1 ~]$</label>
         <span> </span>
-        <input class="prompt" name="prompt" id="prompt" type="text" maxlength="20" oninput="linting()"></input>
+        <input class="prompt" name="prompt" id="prompt" type="text" maxlength="64" autocomplete="off" autocapitalize="off" spellcheck="false">
     </div>
 </div>
+{{ partial "files.html" . }}
 <hr />
 <div class="flex-column" id="projects">
     <h1>Projects</h1>

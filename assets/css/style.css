@@ -65,7 +65,8 @@ a:visited, a:link {
     padding-right: 0;
     border: 1px solid var(--color-text);
     align-items: flex-start;
-    overflow: hidden;
+    justify-content: flex-start;
+    overflow: hidden auto;
     max-height: 500px;
     font-size: 1.2rem;
 }
@@ -88,6 +89,9 @@ a:visited, a:link {
     border: none;
     resize: none;
     font-family: monospace;
+    font-size: inherit;
+    padding: 0 0 0 1ch;
+    outline: none;
     flex: 1;
     min-width: 0;
 }
@@ -302,10 +306,6 @@ code {
     .terminal {
         width: auto;
         margin: 30px 0;
-        font-size: 1rem;
-    }
-
-    .prompt {
         font-size: 1rem;
     }
 

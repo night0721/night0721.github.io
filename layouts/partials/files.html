@@ -1,0 +1,13 @@
+{{- /* Files the terminal can ls, cat and open */ -}}
+{{- $files := slice
+    (dict "name" "about" "text" (site.GetPage "/about").Description "url" "/about")
+    (dict "name" "contact" "text" "Email: night@night0721.xyz\nPGP: 337CA1BED75D09D794A5BD41957D67B8DB7A119B" "url" "/contact")
+    (dict "name" "cv" "text" "PDF, type 'cv' to open it" "url" "/CV.pdf")
+-}}
+{{- range where site.RegularPages "Type" "posts" -}}
+    {{- $files = $files | append (dict "dir" "posts" "name" .File.ContentBaseName "text" .Title "url" .RelPermalink) -}}
+{{- end -}}
+{{- range site.Data.projects -}}
+    {{- $files = $files | append (dict "dir" "projects" "name" .name "text" .description "url" .url) -}}
+{{- end -}}
+<script id="files" type="application/json">{{ $files | jsonify | safeJS }}</script>
