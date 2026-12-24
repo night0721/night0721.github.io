@@ -1,6 +1,6 @@
 ---
 title: "About"
-description: "I am a Computer Science student at the University of Nottingham and a backend developer from United Kingdom. I make free, minimal and open source software, mostly small command line tools in C that I use myself every day. I also make Minecraft mods and plugins, a Discord bot for the CODM community, and websites like a paste bin, image uploader and URL shortener."
+description: "I am a Computer Science student at the University of Nottingham and a backend developer from the United Kingdom. I make free, minimal and open source software, mostly small command line tools in C that I use myself every day. I also make Minecraft mods and plugins, a Discord bot for the CODM community, and websites like a paste bin, image uploader and URL shortener."
 lastmod: "2026-12-24"
 ---
 
