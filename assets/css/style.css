@@ -209,6 +209,14 @@ code {
     width: 100px;
     height: 50px;
     font-weight: bold;
+    background: var(--color-background);
+}
+
+.general-button:hover {
+    border: 2px solid var(--color-background);
+    background: var(--color-text);
+    color: var(--color-background);
+    cursor: pointer;
 }
 
 /* Topbar */
