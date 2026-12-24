@@ -4,6 +4,9 @@ publishDir = "dist"
 
 ignoreErrors = ["error-remote-getjson"]
 
+[params]
+    description = "Backend developer and CS student in the UK. I write small, open source tools in C: a shell, a file manager, a text editor and an encrypted messenger."
+
 [permalinks]
     post = "/blog/:slug"
 

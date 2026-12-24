@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=0.9" />
     <meta name="theme-color" content="#deb4d1" data-react-helmet="true" />
     {{ $title := cond .IsHome .Site.Title .Title }}
-    {{ $description := .Description | default .Summary | default "Backend Developer from Hong Kong" | markdownify | plainify | htmlUnescape }}
+    {{ $description := cond .IsHome .Site.Params.description (.Description | default .Summary | default .Site.Params.description) | markdownify | plainify | htmlUnescape }}
     {{ $description = trim (replaceRE `\s+` " " $description) " " | truncate 160 }}
     <meta name="description" content="{{ $description }}" />
     <meta itemProp="name" content="{{ $title }}" />
